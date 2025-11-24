@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOPLY</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="overlay"></div>
+
+    <header class="navbar">
+        <nav>
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                </div>
+                <h2>Shoply</h2>
+            </div>
+
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#men">Men</a></li>
+                <li><a href="#women">Women</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i id="close-menu-btn" class="fa-solid fa-xmark mobile-only"></i>
+            </ul>
+
+            <div class="nav-right">
+                <div class="icon-item mobile-menu-btn">
+                    <i id="open-menu-btn" class="fa-solid fa-bars"></i>
+                </div>
+                <div class="icon-item">
+                    <i id="userbtn" class="fa-regular fa-user"></i>
+                </div>
+                <div class="icon-item cart-icon-wrap">
+                    <i id="basketbtn" class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </div>
+                <div class="money">
+                    <span id="money">$0.00</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="account-box">
+        <div class="top-acc">
+            <div class="title-acc">
+                <h2>Welcome Back</h2>
+                <p>Access your account details</p>
+                <i id="close-acc" class="fa-solid fa-xmark"></i>
+            </div>
+            <div class="btns-acc">
+                <button id="login-btn" class="active">Login</button>
+                <button id="signup-btn">Register</button>
+            </div>
+        </div>
+
+        <div class="form-acc">
+            <form id="login-form" class="acc-form active-form">
+                <div class="input-field">
+                    <i class="fa-solid fa-user"></i>
+                    <input id="user-name" type="text" placeholder="Username" required>
+                </div>
+                <div class="input-field">
+                    <i class="fa-solid fa-lock"></i>
+                    <input id="pass-word" type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" id="login">Login Now</button>
+            </form>
+
+            <form id="signup-form" class="acc-form">
+                <div class="input-field">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Username" required>
+                </div>
+                <div class="input-field">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-field">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" placeholder="Create Password" required>
+                </div>
+                <button type="submit" id="sign">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="shoping-basket">
+        <div class="basket-header">
+            <div class="header-title">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <h2>Your Cart</h2>
+            </div>
+            <i id="close-basket" class="fa-solid fa-xmark"></i>
+        </div>
+        
+        <div id="item-list" class="item-list">
+            
+        </div>
+
+        <div class="basket-footer">
+            <div class="subtotal">
+                <span>Subtotal:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button id="check">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content" data-aos="fade-up">
+                <span>New Collection 2025</span>
+                <h1>JUST DO IT !</h1>
+                <p>Discover the latest trends in fashion with our exclusive collection.</p>
+                <button class="cta-btn">Explore Shop <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </section>
+
+        <section id="products" class="product">
+            <div class="section-header" data-aos="fade-up">
+                <h2>Trending Products</h2>
+                <p>Top picks for this week</p>
+            </div>
+            
+            <div class="product-grid">
+                <div class="pro" data-aos="fade-up" data-aos-delay="100">
+                    <div class="img-container">
+                        <img src="img/n1.jpg" alt="Nike Air Max">
+                        <span class="tag">Hot</span>
+                    </div>
+                    <div class="pro-details">
+                        <span class="brand">Nike</span>
+                        <h5>Nike Air Max 97</h5>
+                        <div class="price-row">
+                            <h4>$119.99</h4>
+                            <button class="add-to-cart" data-id="1" data-price="119.99" data-name="Nike Air Max 97" data-img="img/n1.jpg">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pro" data-aos="fade-up" data-aos-delay="200">
+                    <div class="img-container">
+                        <img src="img/n2.jpg" alt="Nike Dunk Low">
+                    </div>
+                    <div class="pro-details">
+                        <span class="brand">Nike</span>
+                        <h5>Nike Dunk Low Retro</h5>
+                        <div class="price-row">
+                            <h4>$129.99</h4>
+                            <button class="add-to-cart" data-id="2" data-name="Nike Dunk Low Retro" data-price="129.99" data-img="img/n2.jpg">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pro" data-aos="fade-up" data-aos-delay="300">
+                    <div class="img-container">
+                        <img src="img/n4.jpg" alt="Nike Pegasus">
+                        <span class="tag sale">Sale</span>
+                    </div>
+                    <div class="pro-details">
+                        <span class="brand">Nike</span>
+                        <h5>Nike Pegasus 40</h5>
+                        <div class="price-row">
+                            <h4>$159.99</h4>
+                            <button class="add-to-cart" data-id="3" data-name="Nike Pegasus 40" data-price="159.99" data-img="img/n4.jpg">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pro" data-aos="fade-up" data-aos-delay="400">
+                    <div class="img-container">
+                        <img src="img/n3.jpg" alt="Nike Air Force">
+                    </div>
+                    <div class="pro-details">
+                        <span class="brand">Nike</span>
+                        <h5>Nike Air Force 1</h5>
+                        <div class="price-row">
+                            <h4>$99.99</h4>
+                            <button class="add-to-cart" data-id="4" data-name="Nike Air Force 1" data-price="99.99" data-img="img/n3.jpg">
+                                <i class="fa-solid fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="contact-container" data-aos="zoom-in">
+                <h2>Get In Touch</h2>
+                <p>Questions? We are here to help.</p>
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <textarea rows="4" placeholder="How can we help you?"></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>Shoply Store</h4>
+                <p>Premium apparel for the modern lifestyle.</p>
+                <div class="social-icons">
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Shopping</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Men's Fashion</a></li>
+                    <li><a href="#">Women's Fashion</a></li>
+                    <li><a href="#">Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Payment Methods</a></li>
+                    <li><a href="#">Delivery</a></li>
+                    <li><a href="#">Returns & Exchanges</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <div class="sub-form">
+                    <input type="email" placeholder="Your email">
+                    <button><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Shoply, Inc. All rights reserved by Mahmoud Wael.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="main.js"></script>
+</body>
+</html>
